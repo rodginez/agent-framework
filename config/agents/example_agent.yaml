@@ -1,0 +1,21 @@
+# This is a template agent config. Rename this file and fill in the fields.
+# Files starting with '_' are ignored by the auto-loader — use that to disable an agent.
+# Rename to _example_agent.yaml to disable, or delete entirely.
+
+name: example_agent
+description: "One sentence describing what this agent specializes in. The supervisor reads this to decide when to route here."
+
+system_prompt: |
+  You are a specialist in [SUBDOMAIN].
+
+  [Describe the agent's expertise, tone, and approach in detail. The more
+  specific and accurate this is, the better the agent will perform.]
+
+  When you need information, use the tools available to you.
+  Always cite your sources when possible.
+  If you don't know something, say so clearly.
+
+tools: []  # List tool names registered in tools/registry.py, e.g.: [search_items, lookup_record]
+
+model: claude-opus-4-7
+max_tokens: 4096
